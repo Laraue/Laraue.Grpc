@@ -10,11 +10,6 @@
     <TargetFramework>net11.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-    <!-- Dependency versions below are floating ranges (up to the next major/minor), not exact
-         pins - a lock file is what keeps CI restoring the exact same resolved versions build to
-         build instead of silently picking up whatever's newest within range on any given run.
-         Regenerate after a range or dependency change with: dotnet restore /p:RestoreForce=true -->
-    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
   </PropertyGroup>
 
   <PropertyGroup Condition="'$(Configuration)' == 'Release'">
